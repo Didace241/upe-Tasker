@@ -1,16 +1,20 @@
 {
-  "name": "upe-tasker",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "nodemon": "^3.1.14"
-  }
+ "name": "upe-tasker",
+ "version": "1.0.0",
+ "description": "Plateforme asynchrone de suivi de tâches - Université Privée de
+l'Estuaire",
+ "main": "index.js",
+ "scripts": {
+ "start": "node index.js",
+ "dev": "nodemon index.js"
+ },
+ "keywords": ["upe", "node", "express", "javascript"],
+ "author": "Filière Génie Logiciel UPE",
+ "license": "ISC",
+ "dependencies": {
+ "express": "^4.19.2"
+ },
+ "devDependencies": {
+ "nodemon": "^3.1.0"
+ }
 }
