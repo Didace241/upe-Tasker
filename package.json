@@ -1,8 +1,7 @@
 {
  "name": "upe-tasker",
  "version": "1.0.0",
- "description": "Plateforme asynchrone de suivi de tâches - Université Privée de
-l'Estuaire",
+ "description": "Plateforme asynchrone de suivi de tâches - Université Privée de l'Estuaire",
  "main": "index.js",
  "scripts": {
  "start": "node index.js",

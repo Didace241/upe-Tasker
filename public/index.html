@@ -1,36 +1,74 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
+    <!-- Métadonnées -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre de la page -->
     <title>UPE-Tasker</title>
+
+    <!-- Feuille de style -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+    <!-- ==========================================
+         EN-TÊTE DE L'APPLICATION
+    =========================================== -->
     <header>
         <h1>UPE-Tasker</h1>
         <p>Gestionnaire de tâches universitaire</p>
     </header>
-<main class="app-container">
-        <h1>UPE-Tasker : Suivi Universitaire</h1>
-    <form id="task-form">
-    <input type="text" id="task-input" placeholder="Saisir l'intitulé d'un nouveau
-    projet..." required />
-    <button type="submit" id="btn-submit">Ajouter la tâche</button>
-    </form>
-    <section class="list-section">
-        <h2>Mes Tâches En Cours</h2>
+
+    <!-- ==========================================
+         CONTENU PRINCIPAL
+    =========================================== -->
+    <main class="app-container">
+
+        <h2>UPE-Tasker : Suivi Universitaire</h2>
+
+        <!-- Formulaire d'ajout de tâche -->
+        <form id="task-form">
+
+            <input
+                type="text"
+                id="task-input"
+                placeholder="Saisir l'intitulé d'un nouveau projet..."
+                required
+            >
+
+            <button type="submit" id="btn-submit">
+                Ajouter la tâche
+            </button>
+
+        </form>
+
+        <!-- Liste des tâches -->
+        <section class="list-section">
+
+            <h2>Mes Tâches En Cours</h2>
+
             <ul id="task-list">
-            <!-- Emplacement réservé pour l'injection algorithmique -->
+                <!-- Les nouvelles tâches seront ajoutées ici par JavaScript -->
             </ul>
-    </section>
-</main>
 
+        </section>
 
+    </main>
+
+    <!-- ==========================================
+         PIED DE PAGE
+    =========================================== -->
     <footer>
         <p>&copy; 2026 - Université Privée de l'Estuaire.</p>
     </footer>
 
-<script src="script.js"></script>
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+
 </body>
+
 </html>

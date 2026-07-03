@@ -10,12 +10,15 @@
 // ======================================================
 
 // Formulaire d'ajout de tâche
+
 const formulaireTaches = document.getElementById("task-form");
 
 // Champ de saisie
+
 const champSaisieTache = document.getElementById("task-input");
 
 // Liste des tâches
+
 const conteneurListeTaches = document.getElementById("task-list");
 
 
@@ -26,9 +29,11 @@ const conteneurListeTaches = document.getElementById("task-list");
 formulaireTaches.addEventListener("submit", function (evenementCapture) {
 
     // Empêche le rechargement automatique de la page
+
     evenementCapture.preventDefault();
 
     // Récupère et nettoie le texte saisi
+
     const intituleTacheNettoye = champSaisieTache.value.trim();
 
     // ==================================================
@@ -50,9 +55,11 @@ formulaireTaches.addEventListener("submit", function (evenementCapture) {
 
     // Ajoute le texte de la tâche
     // textContent protège contre les failles XSS
+
     nouvelElementLi.textContent = intituleTacheNettoye;
 
     // Ajoute la classe CSS
+
     nouvelElementLi.classList.add("task-item");
 
     // ==================================================
@@ -66,8 +73,10 @@ formulaireTaches.addEventListener("submit", function (evenementCapture) {
     // ==================================================
 
     // Vide le champ de saisie
+
     champSaisieTache.value = "";
 
     // Replace le curseur dans le champ
+
     champSaisieTache.focus();
 });
