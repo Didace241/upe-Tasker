@@ -4,16 +4,22 @@
  "description": "Plateforme asynchrone de suivi de tâches - Université Privée de l'Estuaire",
  "main": "index.js",
  "scripts": {
- "start": "node index.js",
- "dev": "nodemon index.js"
+  "start": "node index.js",
+  "dev": "nodemon index.js"
  },
- "keywords": ["upe", "node", "express", "javascript"],
+ "keywords": [
+  "upe",
+  "node",
+  "express",
+  "javascript"
+ ],
  "author": "Filière Génie Logiciel UPE",
  "license": "ISC",
  "dependencies": {
- "express": "^4.19.2"
+  "express": "^4.19.2",
+  "mongoose": "^9.7.3"
  },
  "devDependencies": {
- "nodemon": "^3.1.0"
+  "nodemon": "^3.1.0"
  }
 }
